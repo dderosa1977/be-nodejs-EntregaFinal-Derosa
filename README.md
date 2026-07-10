@@ -1,11 +1,17 @@
 # BB-NodeJS-entregaFinal-derosa
 BB-NodeJS-entregaFinal Ruben Dario Derosa 1C202
 
+Link de Vercel: https://be-nodejs-entrega-final-derosa.vercel.app
+Por ejemplo: https://be-nodejs-entrega-final-derosa.vercel.app/api/products
+
 Para pasar el primer endpoint (el Login) para conseguir el token:
 El usuario admin@techlab.com
 La contraseña: techlab2026
 
 Guía de Pruebas API:
+
+Link de Vercel: https://be-nodejs-entrega-final-derosa.vercel.app
+Por ejemplo: https://be-nodejs-entrega-final-derosa.vercel.app/api/products
 
 El proyecto ya incluye el archivo `.env` configurado con la base de datos de Firebase y la clave JWT listas para usar.
 
